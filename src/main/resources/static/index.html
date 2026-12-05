@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0c0b14">
+    <title>Rambo AI | Personal AI Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+            <div class="brand-logo">✦</div>
+            <div>
+                <h2>Rambo<span> AI</span></h2>
+                <small>YOUR AI COMPANION</small>
+            </div>
+        </div>
+
+        <button class="new-chat-btn" id="newChat">
+            <span>＋</span> New Conversation
+        </button>
+
+        <div class="sidebar-section">
+            <p class="section-label">WORKSPACE</p>
+            <div class="nav-item active">
+                <span>◈</span> AI Assistant
+            </div>
+            <div class="nav-item">
+                <span>⌘</span> Explore AI
+            </div>
+        </div>
+
+        <div class="sidebar-section">
+            <p class="section-label">RECENT CHATS</p>
+            <div id="recentChats" class="recent-chats">
+                <p class="empty-history">Your conversations will appear here.</p>
+            </div>
+        </div>
+
+        <div class="sidebar-footer">
+            <div class="profile">
+                <div class="profile-avatar">A</div>
+                <div class="profile-info">
+                    <strong>Rambo</strong>
+                    <small>Student Workspace</small>
+                </div>
+                <span class="profile-menu">•••</span>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- Main content -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <button class="mobile-menu" id="menuBtn">☰</button>
+
+            <div class="page-title">
+                <span>AI Assistant</span>
+                <small> / Personal Workspace</small>
+            </div>
+
+            <div class="topbar-right">
+                <div class="status">
+                    <span class="status-dot"></span>
+                    Local AI
+                </div>
+                <div class="model-badge">✦ GEMMA 2B</div>
+            </div>
+        </header>
+
+        <!-- Chat area -->
+        <section class="chat-area" id="chatArea">
+
+            <div class="welcome-screen" id="welcome">
+
+                <div class="hero-icon">
+                    <div class="hero-icon-inner">✦</div>
+                </div>
+
+                <div class="welcome-label">
+                    YOUR PERSONAL AI COMPANION
+                </div>
+
+                <h1>Hello, Rambo<span>!</span></h1>
+
+                <h2>What would you like to explore today?</h2>
+
+                <p class="welcome-description">
+                    Ask questions, explore ideas, learn something new
+                    or simply have a conversation.
+                </p>
+
+                <div class="suggestion-grid">
+
+                    <button class="suggestion-card"
+                            data-prompt="Explain Java programming in simple words">
+                        <span class="suggestion-icon purple">⌘</span>
+                        <strong>Learn Programming</strong>
+                        <small>Understand Java and coding concepts</small>
+                    </button>
+
+                    <button class="suggestion-card"
+                            data-prompt="Give me some creative project ideas for college">
+                        <span class="suggestion-icon blue">✧</span>
+                        <strong>Creative Ideas</strong>
+                        <small>Discover new ideas and possibilities</small>
+                    </button>
+
+                    <button class="suggestion-card"
+                            data-prompt="Help me prepare a study plan for my exams">
+                        <span class="suggestion-icon orange">▤</span>
+                        <strong>Study Assistant</strong>
+                        <small>Plan your learning and preparation</small>
+                    </button>
+
+                    <button class="suggestion-card"
+                            data-prompt="Tell me an interesting fact about technology">
+                        <span class="suggestion-icon green">◎</span>
+                        <strong>Explore Technology</strong>
+                        <small>Discover interesting tech facts</small>
+                    </button>
+
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Message input -->
+        <footer class="chat-footer">
+
+            <div class="input-container">
+
+                <textarea
+                        id="messageInput"
+                        rows="1"
+                        placeholder="Message Rambo AI..."
+                        aria-label="Type your message"
+                ></textarea>
+
+                <div class="input-actions">
+                    <span class="input-hint">
+                        Enter to send · Shift + Enter for new line
+                    </span>
+
+                    <button id="sendBtn" class="send-button"
+                            aria-label="Send message">
+                        ↑
+                    </button>
+                </div>
+
+            </div>
+
+            <p class="disclaimer">
+                Rambo AI can make mistakes. Verify important information.
+            </p>
+
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

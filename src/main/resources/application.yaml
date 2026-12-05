@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: spring
+
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        model: gemma:2b
+
+server:
+  port: 8080
